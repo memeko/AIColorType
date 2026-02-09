@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: aicolortype
+    env: docker
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_TOKEN
+        sync: false
